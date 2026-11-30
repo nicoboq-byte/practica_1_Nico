@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101510">
+  <meta name="description" content="Descubre el Grado Superior de Mecatrónica Industrial: automatización, robótica y mantenimiento de sistemas industriales.">
+  <title>Mecatrónica Industrial | Diseña la industria del futuro</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+    :root{--ink:#f4f3ec;--muted:#a9ada3;--bg:#101510;--panel:#171d17;--line:rgba(255,255,255,.12);--lime:#d1f36a;--orange:#ff875b;--max:1180px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}body{margin:0;background:var(--bg);color:var(--ink);font-family:'DM Sans',sans-serif;line-height:1.6}a{color:inherit;text-decoration:none}button{font:inherit}.wrap{width:min(var(--max),calc(100% - 48px));margin:auto}.eyebrow{display:inline-flex;align-items:center;gap:10px;color:var(--lime);font-size:.77rem;font-weight:700;letter-spacing:.15em;text-transform:uppercase}.eyebrow:before{content:'';width:25px;height:1px;background:currentColor}h1,h2,h3,p{margin-top:0}h1,h2,h3{font-family:'Space Grotesk',sans-serif;letter-spacing:-.045em}h1{font-size:clamp(3.2rem,7.5vw,6.6rem);line-height:.98;margin:24px 0}h2{font-size:clamp(2.2rem,4.6vw,4rem);line-height:1.05;margin:17px 0}p{color:var(--muted)}
+    .header{position:sticky;top:0;z-index:10;background:rgba(16,21,16,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}.nav{height:76px;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:11px;font-family:'Space Grotesk';font-weight:700;letter-spacing:-.03em}.brand-mark{width:34px;height:34px;border-radius:10px;background:var(--lime);color:#15200c;display:grid;place-items:center;font-size:1.1rem}.nav-links{display:flex;gap:30px;align-items:center;font-size:.9rem;color:#c5c8bf}.nav-links a:hover{color:var(--lime)}.button{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:0;border-radius:5px;padding:14px 20px;font-weight:700;transition:transform .2s,background .2s;cursor:pointer}.button:hover{transform:translateY(-2px)}.button-lime{background:var(--lime);color:#13180d}.button-lime:hover{background:#e0ff88}.button-outline{border:1px solid var(--line);color:var(--ink);background:transparent}.menu-toggle{display:none;background:none;border:0;color:var(--ink);font-size:1.5rem;cursor:pointer}
+    .hero{position:relative;overflow:hidden;padding:90px 0 84px}.hero:after{content:'';position:absolute;right:-170px;top:20px;width:590px;height:590px;border:1px solid rgba(209,243,106,.13);border-radius:50%;box-shadow:0 0 0 65px rgba(209,243,106,.025),0 0 0 130px rgba(209,243,106,.02);pointer-events:none}.hero-grid{display:grid;grid-template-columns:1.03fr .97fr;gap:58px;align-items:center;position:relative;z-index:1}.hero-copy{max-width:660px}.hero h1 span{color:var(--lime)}.hero-copy>p{max-width:540px;font-size:1.1rem;margin-bottom:28px}.hero-actions{display:flex;flex-wrap:wrap;gap:12px}.hero-note{display:flex;gap:25px;margin-top:45px;padding-top:22px;border-top:1px solid var(--line)}.note-item strong{display:block;font-family:'Space Grotesk';font-size:1.15rem}.note-item span{font-size:.8rem;color:var(--muted)}.visual{position:relative;min-height:475px;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:radial-gradient(ellipse at 50% 42%,#34402b 0,#1b251c 38%,#141a15 75%)}.visual-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:34px 34px;mask-image:linear-gradient(transparent,black 20%,black 78%,transparent)}.orbit{position:absolute;width:270px;height:270px;border:1px solid rgba(209,243,106,.48);border-radius:50%;left:50%;top:48%;transform:translate(-50%,-50%) rotate(-24deg);box-shadow:0 0 45px rgba(209,243,106,.12),inset 0 0 35px rgba(209,243,106,.08)}.orbit:before,.orbit:after{content:'';position:absolute;border:1px solid rgba(255,135,91,.58);border-radius:50%;inset:32px -35px;transform:rotate(57deg)}.orbit:after{inset:70px -18px;border-color:rgba(209,243,106,.35);transform:rotate(-63deg)}.core{position:absolute;left:50%;top:48%;transform:translate(-50%,-50%);width:100px;height:100px;border-radius:25px;background:linear-gradient(145deg,#e5ff9b,#9cce3a);display:grid;place-items:center;color:#14200c;font-size:2.5rem;box-shadow:0 0 60px rgba(209,243,106,.3);rotate:45deg}.core span{rotate:-45deg}.visual-label{position:absolute;bottom:25px;left:25px;font-family:'Space Grotesk';font-weight:600}.visual-label small{display:block;color:var(--muted);font-family:'DM Sans';font-weight:400}.chip{position:absolute;background:rgba(16,21,16,.85);backdrop-filter:blur(8px);border:1px solid var(--line);padding:10px 13px;border-radius:5px;font-size:.8rem}.chip-one{top:18%;left:9%}.chip-two{top:26%;right:8%}.chip-three{right:11%;bottom:22%}.chip b{color:var(--lime);margin-right:5px}
+    .strip{border-block:1px solid var(--line);padding:20px 0}.strip-inner{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}.strip-label{color:var(--muted);font-size:.78rem;text-transform:uppercase;letter-spacing:.12em}.strip-item{font-family:'Space Grotesk';font-weight:600;font-size:.92rem;color:#d4d7ce}.section{padding:105px 0}.section-head{max-width:680px;margin-bottom:46px}.section-head>p{font-size:1.05rem}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:var(--panel);border:1px solid var(--line);padding:27px;border-radius:6px;min-height:235px;transition:border-color .2s,transform .2s}.card:hover{border-color:rgba(209,243,106,.55);transform:translateY(-4px)}.card-icon{width:44px;height:44px;display:grid;place-items:center;border:1px solid rgba(209,243,106,.25);border-radius:5px;color:var(--lime);font-size:1.25rem;margin-bottom:26px}.card h3{font-size:1.3rem;margin-bottom:10px}.card p{font-size:.92rem;margin:0}.about{background:#151b15}.about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:80px;align-items:center}.about-aside{padding:34px;border:1px solid var(--line);background:linear-gradient(145deg,#1d261b,#151a15);border-radius:6px}.about-aside .big{font-family:'Space Grotesk';font-size:4rem;line-height:1;color:var(--lime);font-weight:700}.about-aside p{margin:12px 0 25px}.check-list{list-style:none;padding:0;margin:0}.check-list li{padding:13px 0;border-top:1px solid var(--line);display:flex;gap:12px;color:#d9dcd4}.check-list li span{color:var(--lime)}.about-copy>p{max-width:580px}.career-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:36px}.career{padding:20px;border:1px solid var(--line);border-radius:5px;background:var(--panel);font-weight:600;font-size:.9rem}.career span{display:block;color:var(--lime);font-size:1.15rem;margin-bottom:15px}.cta{padding:0 0 100px}.cta-box{padding:55px;display:flex;align-items:center;justify-content:space-between;gap:35px;background:var(--lime);color:#151a10;border-radius:7px}.cta-box h2{max-width:660px;margin:12px 0 0}.cta-box p{color:#424d32;margin:12px 0 0}.cta-box .button{background:#151a10;color:white;white-space:nowrap}.footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-size:.85rem}.footer-inner{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.footer a:hover{color:var(--lime)}
+    @media(max-width:850px){.hero-grid,.about-grid{grid-template-columns:1fr;gap:35px}.hero{padding-top:65px}.visual{min-height:410px}.cards{grid-template-columns:repeat(2,1fr)}.about-grid{gap:25px}.career-grid{grid-template-columns:repeat(2,1fr)}.cta-box{padding:38px;align-items:flex-start;flex-direction:column}}
+    @media(max-width:620px){.wrap{width:min(var(--max),calc(100% - 34px))}.nav{height:66px}.menu-toggle{display:block}.nav-links{display:none;position:absolute;top:66px;left:0;right:0;padding:20px 24px 25px;background:#101510;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:18px}.nav-links.open{display:flex}.nav-links .button{width:100%}.hero{padding:55px 0 60px}.hero h1{font-size:clamp(3rem,15vw,4.5rem)}.hero-copy>p{font-size:1rem}.hero-note{gap:15px;justify-content:space-between}.visual{min-height:340px}.orbit{width:220px;height:220px}.core{width:80px;height:80px}.chip{font-size:.7rem;padding:8px}.section{padding:75px 0}.cards{grid-template-columns:1fr}.card{min-height:unset}.strip-inner{justify-content:flex-start}.strip-label{width:100%}.strip-item{font-size:.82rem}.career-grid{grid-template-columns:1fr 1fr}.career{font-size:.8rem;padding:15px}.cta{padding-bottom:70px}.cta-box{padding:28px}.cta-box h2{font-size:2.3rem}.footer-inner{flex-direction:column}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+  </style>
+</head>
+<body>
+  <header class="header">
+    <nav class="nav wrap" aria-label="Navegación principal">
+      <a class="brand" href="#inicio" aria-label="Mecatrónica, inicio"><span class="brand-mark">M</span> mecatrónica<span style="color:var(--lime)">.</span></a>
+      <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#formacion">La formación</a><a href="#salidas">Salidas profesionales</a><a href="#centro">El programa</a>
+        <a class="button button-lime" href="#contacto">Solicita información <span aria-hidden="true">↗</span></a>
+      </div>
+    </nav>
+  </header>
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-grid wrap">
+        <div class="hero-copy">
+          <span class="eyebrow">FP · Grado Superior</span>
+          <h1>La industria<br>no se detiene.<br><span>Tú tampoco.</span></h1>
+          <p>Aprende a diseñar, programar y mantener los sistemas inteligentes que están transformando el mundo industrial.</p>
+          <div class="hero-actions"><a class="button button-lime" href="#contacto">Descubre el programa <span aria-hidden="true">→</span></a><a class="button button-outline" href="#formacion">Explora la formación</a></div>
+          <div class="hero-note"><div class="note-item"><strong>2.000 h</strong><span>Formación práctica</span></div><div class="note-item"><strong>2 años</strong><span>Grado Superior</span></div><div class="note-item"><strong>FCT</strong><span>Prácticas en empresa</span></div></div>
+        </div>
+        <div class="visual" aria-label="Ilustración abstracta de un sistema mecatrónico">
+          <div class="visual-grid"></div><div class="orbit"></div><div class="core"><span>⚙</span></div>
+          <div class="chip chip-one"><b>●</b> Automatización</div><div class="chip chip-two"><b>●</b> Robótica</div><div class="chip chip-three"><b>●</b> Industria 4.0</div>
+          <div class="visual-label">Sistemas que piensan<small>Personas que los hacen posibles.</small></div>
+        </div>
+      </div>
+    </section>
+    <div class="strip"><div class="strip-inner wrap"><span class="strip-label">Tecnologías que aprenderás</span><span class="strip-item">⌘ Automatización</span><span class="strip-item">◈ Robótica</span><span class="strip-item">⌁ Neumática</span><span class="strip-item">◉ PLCs</span><span class="strip-item">⌬ Industria 4.0</span></div></div>
+    <section class="section" id="formacion">
+      <div class="wrap"><div class="section-head"><span class="eyebrow">Aprende haciendo</span><h2>Una formación para<br>el mundo real.</h2><p>Combina mecánica, electrónica e informática para resolver retos reales en entornos industriales cada vez más automatizados.</p></div>
+        <div class="cards">
+          <article class="card"><div class="card-icon">⚙</div><h3>Automatización industrial</h3><p>Programa autómatas, configura sensores y diseña sistemas de control que hacen que todo funcione.</p></article>
+          <article class="card"><div class="card-icon">⌘</div><h3>Robótica y movimiento</h3><p>Trabaja con robots industriales, sistemas de manipulación y tecnologías de fabricación flexible.</p></article>
+          <article class="card"><div class="card-icon">⌁</div><h3>Mecánica y neumática</h3><p>Interpreta planos y comprende los mecanismos, circuitos hidráulicos y sistemas neumáticos.</p></article>
+          <article class="card"><div class="card-icon">◉</div><h3>Mantenimiento inteligente</h3><p>Diagnostica averías y aplica mantenimiento preventivo y predictivo con herramientas actuales.</p></article>
+          <article class="card"><div class="card-icon">⌬</div><h3>Diseño y digitalización</h3><p>Modela soluciones con herramientas CAD y conecta equipos mediante tecnologías de Industria 4.0.</p></article>
+          <article class="card"><div class="card-icon">↗</div><h3>Proyecto y empresa</h3><p>Desarrolla un proyecto integrador y lleva tus conocimientos a un entorno profesional real.</p></article>
+        </div>
+      </div>
+    </section>
+    <section class="section about" id="centro"><div class="about-grid wrap">
+      <aside class="about-aside"><span class="eyebrow">Tu siguiente paso</span><div class="big">2 años</div><p>Para convertir tu curiosidad por la tecnología en una profesión con futuro.</p><ul class="check-list"><li><span>✓</span> Aprendizaje práctico y aplicado</li><li><span>✓</span> Formación en centros de trabajo</li><li><span>✓</span> Competencias para la industria actual</li><li><span>✓</span> Título oficial de Técnico Superior</li></ul></aside>
+      <div class="about-copy"><span class="eyebrow">Grado Superior</span><h2>Conecta las piezas.<br>Impulsa el cambio.</h2><p>La Mecatrónica Industrial integra disciplinas para crear y mantener maquinaria avanzada. Durante el ciclo aprenderás a planificar, supervisar y ejecutar el montaje y mantenimiento de instalaciones automatizadas.</p><p>Una formación pensada para quienes disfrutan resolviendo problemas, trabajando en equipo y descubriendo cómo funcionan las cosas.</p><a class="button button-outline" href="#contacto">Quiero saber más <span aria-hidden="true">→</span></a></div>
+    </div></section>
+    <section class="section" id="salidas"><div class="wrap"><div class="section-head"><span class="eyebrow">Un sector con futuro</span><h2>Tu talento, en movimiento.</h2><p>Las competencias en mecatrónica abren puertas en sectores que necesitan profesionales capaces de unir tecnología y producción.</p></div>
+      <div class="career-grid"><div class="career"><span>01</span>Técnico/a de mantenimiento</div><div class="career"><span>02</span>Especialista en automatización</div><div class="career"><span>03</span>Programador/a de PLC y robótica</div><div class="career"><span>04</span>Diseño de sistemas mecatrónicos</div></div>
+    </div></section>
+    <section class="cta" id="contacto"><div class="cta-box wrap"><div><span class="eyebrow" style="color:#27351a">Tu futuro empieza aquí</span><h2>¿Listo para poner la industria en marcha?</h2><p>Da el primer paso y descubre si la Mecatrónica Industrial es para ti.</p></div><a class="button" href="mailto:info@centrofp.example?subject=Informaci%C3%B3n%20sobre%20Mecatr%C3%B3nica%20Industrial">Solicita información <span aria-hidden="true">↗</span></a></div></section>
+  </main>
+  <footer class="footer"><div class="footer-inner wrap"><span>© <span id="year"></span> Mecatrónica Industrial · FP Grado Superior</span><a href="#inicio">Volver arriba ↑</a><span>Diseña la industria del futuro.</span></div></footer>
+  <script>
+    const toggle = document.querySelector('.menu-toggle');
+    const nav = document.querySelector('#navLinks');
+    toggle.addEventListener('click', () => {
+      const isOpen = nav.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', String(isOpen));
+      toggle.setAttribute('aria-label', isOpen ? 'Cerrar menú' : 'Abrir menú');
+      toggle.textContent = isOpen ? '×' : '☰';
+    });
+    nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded', 'false');
+      toggle.setAttribute('aria-label', 'Abrir menú');
+      toggle.textContent = '☰';
+    }));
+    document.querySelector('#year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
